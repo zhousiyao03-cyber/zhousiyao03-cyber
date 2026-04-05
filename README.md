@@ -19,14 +19,6 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=zhousiyao03-cyber&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
-## Weekly Development Breakdown
-
-<!--START_SECTION:waka-->
-<!-- WakaTime stats will appear here after setup -->
-<!--END_SECTION:waka-->
-
-> To enable weekly coding stats, see the [WakaTime setup section](#wakatime-setup) below.
-
 ## Activity Graph
 
 <p align="center">
