@@ -30,6 +30,9 @@ You pay $20–200/month for Claude. Every insight, every solved problem — gone
 | **`Capture`** | Rich Text Editor | Notion-level block editor — code, Mermaid, Excalidraw, tables, callouts, images |
 | **`Capture`** | Ask AI | Chat with your knowledge base via hybrid RAG (semantic + keyword + citation) |
 | **`Learn`** | Learning Notebooks | AI outlines, blind-spot analysis, review question generation |
+| **`Learn`** | OSS Project Notes | Organized notes per open-source project you're studying or contributing to |
+| **`Track`** | Focus Tracker | macOS menubar app — automatic window tracking, session analysis, daily heatmaps |
+| **`Track`** | Portfolio Tracker | Investment portfolio tracking with real-time news integration |
 | **`Insights`** | Token Dashboard | Track Claude/Codex consumption and your "Token → Knowledge" conversion rate |
 
 ### Tech Stack
