@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I'm Zhou Siyao <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px"/></h1>
+<h1 align="center">Hey, I'm zeusyaoyao <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px"/></h1>
 
 <p align="center">
   <em>Building tools that turn AI usage into lasting personal value.</em>
@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/zhousiyao03-cyber/knosi"><img src="https://img.shields.io/badge/Knosi-knosi.xyz-0ea5e9?style=flat-square" alt="Knosi"/></a>
-  <a href="https://x.com/nicknisi_dev"><img src="https://img.shields.io/badge/X-@nicknisi__dev-000?style=flat-square&logo=x" alt="X"/></a>
+  <a href="https://x.com/useknosi"><img src="https://img.shields.io/badge/X-@useknosi-000?style=flat-square&logo=x" alt="X"/></a>
 </p>
 
 ---
@@ -16,7 +16,7 @@
 <p>
   <a href="https://github.com/zhousiyao03-cyber/knosi"><img src="https://img.shields.io/github/stars/zhousiyao03-cyber/knosi?style=flat-square&color=0ea5e9" alt="Stars"/></a>
   <a href="https://github.com/zhousiyao03-cyber/knosi/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-blue?style=flat-square" alt="License"/></a>
-  <a href="https://knosi.vercel.app"><img src="https://img.shields.io/badge/demo-live-brightgreen?style=flat-square" alt="Live Demo"/></a>
+  <a href="https://www.knosi.xyz"><img src="https://img.shields.io/badge/product-knosi.xyz-brightgreen?style=flat-square" alt="Product"/></a>
 </p>
 
 **[Knosi](https://github.com/zhousiyao03-cyber/knosi)** is a self-hosted, open-source knowledge management platform that turns your AI conversations into a knowledge base you own forever.
@@ -38,7 +38,7 @@ You pay $20–200/month for Claude. Every insight, every solved problem — gone
 
 ### Quick Links
 
-- **Live demo:** [knosi.vercel.app](https://knosi.vercel.app)
+- **Product:** [knosi.xyz](https://www.knosi.xyz)
 - **Source:** [github.com/zhousiyao03-cyber/knosi](https://github.com/zhousiyao03-cyber/knosi)
 - **Contributing:** [CONTRIBUTING.md](https://github.com/zhousiyao03-cyber/knosi/blob/main/CONTRIBUTING.md)
 
